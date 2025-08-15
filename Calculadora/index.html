@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js"></script>
+    <title>Document</title>
+    
+</head>
+<body>
+    <h1 class="titulo">Calculadora Simple con Html y Js</h1>
+    <div class="padre">
+        <nav class="seccion1">
+            <h2>Ingresa el primer numero:</h2>
+            <input type="number" id="num1" placeholder="Ingresa el primer numero">
+            <h2>Ingresa el segundo numero:</h2>
+            <input type="number" id="num2"placeholder="Ingresa el segundo numero">
+        </nav>
+        <br>
+        <nav class="segundaParte">
+            <select name="opcion" id="opcion">
+                <option value="+">Sumar</option>
+                <option value="-">Restar</option>
+                <option value="*">Multiplicar</option>
+                <option value="/">Dividir</option>
+            </select>
+        </nav>
+        <br>
+        <nav class="parteFinal">
+            <input type="submit" class="button" value="Enviar" onclick="operacion()">
+            <p id="parrafo"></p>
+        </nav>
+    </div>
+</body>
+</html>

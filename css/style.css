@@ -1,0 +1,169 @@
+body{
+    background-color: #243642;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url('../imagenes/fondo.jpg');
+    background-repeat: no-repeat;
+}
+.titulo{
+    color: white;
+    font-size: 30px;
+
+}
+
+.subtitulo{
+    color: white;
+    font-size: 20px;
+}
+
+#seccion-mascota{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#seccion-mascota img{
+    width: 180px;
+    height: 180px;
+}
+
+/* input{
+    display: none;
+}
+
+input:checked + label{
+    background-color: red;
+} */
+
+.tarjetas{
+    display: flex;
+    gap: 10px;
+}
+.tarjetas p{
+    color: white;
+    background-color: #40534C;
+    border-radius: 10px;
+    width: 90px;
+    height: 30px;
+    text-align: center;
+}
+
+.tarjetasMokepon{
+    background-color: #387478;
+    border-radius: 15px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+#boton-mascotas{
+    background-color:#629584;
+    border: 3px solid #E2F1E7;
+    width: 300px;
+    height: 50px;
+    padding:5px;
+    margin-top:40px;
+    font-size: 20px;
+    color: white;
+    border-radius: 15px;
+}
+
+#seccion-ataque{
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* --------------------------------------------- SECCION 2 ------------------------------- */
+
+.botones{
+    display: flex;
+    gap: 7px;
+}
+
+.botones button{
+    width: 80px;
+    height: 6vh;
+    border-radius: 10px;
+    font-size: 20px;
+    border-color: transparent;
+}
+
+.botones button:hover{
+    background-color:#B9E5E8;
+}
+
+#mensajes{
+    background-color: #708871;
+    width: 50vh;
+    height: 15vh;
+    border-radius: 10px;
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#resultado{
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+
+#boton-reiniciar{
+    background-color: #CBDCEB;
+    width: 100px;
+    height: 30px;
+    border-radius: 8px;
+    font-size: 15px;
+    border-color: transparent;
+
+}
+
+.combate{
+    color: white;
+    display: grid;
+    grid-template-columns: 100px 100px ;
+}
+
+.combate-jugador , .combate-enemigo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#ver-mapa{
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#ver-mapa button{
+    background-color:#629584;
+    border: 3px solid #E2F1E7;
+    width: 160/px;
+    height: 50px;
+    padding:5px;
+    margin:10px 0;
+    font-size: 20px;
+    color: white;
+    border-radius: 15px;    
+}
+@media (max-width:360px) {  
+    .tarjetas{
+        flex-direction: column;
+    }
+    .botones{
+        flex-direction: column;
+    }
+}
+
+@media (max-width:300px) {  
+    #ver-mapa div{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+}
